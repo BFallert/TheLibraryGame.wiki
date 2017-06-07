@@ -6,7 +6,7 @@ Welcome to the TheLibraryGame wiki!
 ## Spielstand
 ## Statistiken
 ## Abmelden
-## Administration
+## [Administration](Administration)
 ## Lösche meinen Account
 ## Meine Einstellungen
 ## Nutzungsbedingungen
